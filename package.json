@@ -2,7 +2,7 @@
   "name": "llamagraph",
   "private": true,
   "scripts": {
-    "dev": "concurrently \"pnpm --filter frontend dev\" \"backend\\.venv\\Scripts\\python.exe -m uvicorn backend.main:app --reload --port 8000\""
+    "dev": "concurrently \"pnpm --filter frontend dev\" \"backend\\.venv\\Scripts\\python.exe -m uvicorn backend.main:app --reload --reload-dir backend/routers --reload-dir backend/services --reload-dir backend/models --port 8000\""
   },
   "devDependencies": {
     "concurrently": "^9.2.1"

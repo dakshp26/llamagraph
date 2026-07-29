@@ -23,5 +23,9 @@ overrides:
   shell-quote@>=1.1.0 <=1.8.3: '>=1.8.4'
   vite@>=8.0.0 <=8.0.15: '>=8.0.16'
 
-settings:
-  minimumReleaseAge: "7200"
+
+minimumReleaseAge: 7200
+minimumReleaseAgeExclude:
+  - brace-expansion
+trustPolicyExclude:
+  - semver
